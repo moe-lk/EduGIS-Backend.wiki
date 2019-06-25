@@ -1,6 +1,6 @@
 Geographic Information System for MoE Sri Lanka.
 
-## Main Objectives
+## Main Objective
 
 Visualize school and relevant information using a suitable Geographical visualization.   
 
